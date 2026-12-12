@@ -17,7 +17,9 @@ body{margin:0;background:var(--page);color:var(--text)}button{font:inherit;color
 
 .tools{display:flex;align-items:center;gap:3px}.tools .action{padding-inline:6px}.tools .divider{width:1px;height:16px;background:var(--border);margin-inline:3px}.tools #clear:hover{color:#e8858e}.tool-label{white-space:nowrap}.helper{padding:2px 5px;border:1px solid var(--border);background:var(--bar);border-radius:4px;color:var(--muted);font-size:10px;line-height:1.2}.helper:hover{color:var(--accent)}.editor .caret-mirror{visibility:hidden;scrollbar-width:none}.completion{position:absolute;z-index:3;min-width:150px;width:min(245px,calc(100% - 12px));padding:4px;background:var(--bar);border:1px solid var(--border);border-radius:8px;box-shadow:0 8px 24px #0004;max-height:177px;overflow:auto}.suggestion{width:100%;display:flex;justify-content:space-between;align-items:center;gap:7px;padding:5px 7px;border:0;border-radius:4px;background:none;text-align:left;font:12px/1.25 ui-monospace,Consolas,monospace;white-space:nowrap}.suggestion[aria-selected=true],.suggestion:hover{background:var(--accent-bg);color:var(--accent)}.suggestion small{font:10px system-ui,sans-serif;color:var(--muted)}.change-notice{display:flex;align-items:center;gap:8px}.change-notice[hidden],.completion[hidden]{display:none}dialog{width:min(440px,calc(100% - 36px));color:var(--text);background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:22px;box-shadow:0 14px 60px #0006}dialog::backdrop{background:#0c0814a8}dialog h2{font-size:19px;margin:0 0 14px}dialog dl{font-size:12px;margin:0;line-height:1.65}dialog dt{margin-top:9px;font-weight:650;color:var(--accent)}dialog dd{margin:2px 0;color:var(--muted)}dialog form{display:flex;justify-content:flex-end;margin-top:14px}code,kbd{font-family:ui-monospace,Consolas,monospace}@media(max-width:450px){.tools{gap:1px}.tools .divider{margin-inline:1px}.tools #download .tool-label{display:none}.pane-head{padding-inline:11px}.bottom{flex-wrap:wrap}}
 
-.utility{display:flex;align-items:center;gap:4px}.utility [aria-pressed=true],.viewport-controls [aria-pressed=true]{background:var(--accent-bg);color:var(--accent)}.viewport-controls{display:flex;gap:2px;align-items:center;white-space:nowrap}.viewport-controls .action{padding:3px 4px;font:10px ui-monospace,Consolas,monospace}.stage{overflow:auto}.stage iframe{flex:none;min-width:0;margin-inline:auto}.pane.expanded{position:fixed;inset:12px;z-index:10;height:auto;box-shadow:0 0 0 20px #0a0813be}.console{flex:none;height:clamp(105px,29%,220px);border-top:1px solid var(--border);background:var(--field);display:flex;flex-direction:column;min-height:0}.console[hidden],.findbar[hidden]{display:none}.console-head{display:flex;align-items:center;gap:8px;justify-content:space-between;padding:4px 10px;border-bottom:1px solid var(--border);font-size:11px;color:var(--muted)}.console-log{overflow:auto;list-style:none;margin:0;padding:0 10px 8px;flex:1}.console-log:empty::before{content:"出力はまだありません。console.log() の結果やエラーがここに表示されます。";display:block;padding:9px 0;color:var(--dim);font-size:11px}.console-log li{padding:5px 0;border-bottom:1px solid var(--border);white-space:pre-wrap;overflow-wrap:anywhere;font:11px/1.35 ui-monospace,Consolas,monospace;color:var(--muted)}.console-log [data-level=error]{color:#ec8d98}.console-log [data-level=warn]{color:#eac27e}:root[data-theme=light] .console-log [data-level=error]{color:#ab2434}:root[data-theme=light] .console-log [data-level=warn]{color:#875a15}.findbar{display:grid;grid-template-columns:minmax(0,1fr) auto auto auto;gap:5px;padding:6px 8px;border-bottom:1px solid var(--border);background:var(--bar);flex:none;align-items:center;font-size:11px}.findbar input{min-width:0;width:100%;border:1px solid var(--border);border-radius:5px;background:var(--field);color:var(--text);font:inherit;padding:5px 7px}.findbar input:focus-visible{outline:1px solid var(--accent)}.findbar .result{color:var(--muted);text-align:center;white-space:nowrap}.findbar .action{padding:4px 5px}.editor textarea::selection{background:color-mix(in srgb,var(--selection) 68%,transparent)}.editor mark{color:inherit;background:color-mix(in srgb,var(--accent) 38%,transparent);border-radius:2px}.preview-status[data-paused=true]{color:var(--dim)}@media(max-width:420px){.utility{gap:0}.utility .action{padding-inline:4px}.url{font-size:9px}.browser{gap:6px;padding-inline:7px}.viewport-controls .action{padding-inline:3px}}
+.utility{display:flex;align-items:center;gap:4px}.utility [aria-pressed=true],.viewport-controls [aria-pressed=true]{background:var(--accent-bg);color:var(--accent)}.viewport-controls{display:flex;gap:2px;align-items:center;white-space:nowrap}.viewport-controls .action{padding:3px 4px;font:10px ui-monospace,Consolas,monospace}.stage{display:block;overflow:auto;min-height:0;overscroll-behavior-x:contain}.stage iframe{display:block;height:100%;min-width:0;margin-inline:auto;touch-action:auto}.pane.expanded{position:fixed;inset:12px;z-index:10;height:auto;box-shadow:0 0 0 20px #0a0813be}.console{flex:none;height:clamp(105px,29%,220px);border-top:1px solid var(--border);background:var(--field);display:flex;flex-direction:column;min-height:0}.console[hidden],.findbar[hidden]{display:none}.console-head{display:flex;align-items:center;gap:8px;justify-content:space-between;padding:4px 10px;border-bottom:1px solid var(--border);font-size:11px;color:var(--muted)}.console-log{overflow:auto;list-style:none;margin:0;padding:0 10px 8px;flex:1}.console-log:empty::before{content:"出力はまだありません。console.log() の結果やエラーがここに表示されます。";display:block;padding:9px 0;color:var(--dim);font-size:11px}.console-log li{padding:5px 0;border-bottom:1px solid var(--border);white-space:pre-wrap;overflow-wrap:anywhere;font:11px/1.35 ui-monospace,Consolas,monospace;color:var(--muted)}.console-log [data-level=error]{color:#ec8d98}.console-log [data-level=warn]{color:#eac27e}:root[data-theme=light] .console-log [data-level=error]{color:#ab2434}:root[data-theme=light] .console-log [data-level=warn]{color:#875a15}.findbar{display:grid;grid-template-columns:minmax(0,1fr) auto auto auto;gap:5px;padding:6px 8px;border-bottom:1px solid var(--border);background:var(--bar);flex:none;align-items:center;font-size:11px}.findbar input{min-width:0;width:100%;border:1px solid var(--border);border-radius:5px;background:var(--field);color:var(--text);font:inherit;padding:5px 7px}.findbar input:focus-visible{outline:1px solid var(--accent)}.findbar .result{color:var(--muted);text-align:center;white-space:nowrap}.findbar .action{padding:4px 5px}.editor textarea::selection{background:color-mix(in srgb,var(--selection) 68%,transparent)}.editor mark{color:inherit;background:color-mix(in srgb,var(--accent) 38%,transparent);border-radius:2px}.preview-status[data-paused=true]{color:var(--dim)}@media(max-width:420px){.utility{gap:0}.utility .action{padding-inline:4px}.url{font-size:9px}.browser{gap:6px;padding-inline:7px}.viewport-controls .action{padding-inline:3px}}
+
+.editor-foot{height:38px}.editor-foot-tools,.quote-keys{display:flex;align-items:center;gap:5px}.editor-foot-tools{gap:9px}.quote-label{white-space:nowrap}.quote-keys .helper{width:30px;height:29px;padding:0;font:700 16px ui-monospace,Consolas,monospace;touch-action:manipulation}.quote-keys .helper:active{background:var(--accent-bg)}@media(max-width:440px){.editor-format{display:none}.quote-keys .helper{width:36px;height:32px}.editor-foot{height:40px}}
 </style>
 </head>
 <body>
@@ -45,12 +47,12 @@ body{margin:0;background:var(--page);color:var(--text)}button{font:inherit;color
         <input id="replace-text" aria-label="置換後の文字列" placeholder="置換後の文字列" autocomplete="off" spellcheck="false"><button type="button" class="action" id="replace-one">置換</button><button type="button" class="action" id="replace-all">すべて</button><button type="button" class="action" id="find-close" aria-label="検索を閉じる">✕</button>
       </div>
       <div class="editor" role="tabpanel" id="editor-panel" aria-labelledby="tab-html"><div class="gutter" aria-hidden="true"><div id="lines"></div></div><pre id="highlight" aria-hidden="true"></pre><textarea id="source" aria-label="HTML コード" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" wrap="off" aria-autocomplete="list" aria-controls="completion"></textarea><pre id="caret-mirror" class="caret-mirror" aria-hidden="true"></pre><div id="completion" class="completion" role="listbox" aria-label="補完候補" hidden></div></div>
-      <div class="pane-foot status"><span id="position">Ln 1, Col 1</span><span>UTF-8 &nbsp; · &nbsp; 2 spaces &nbsp; <button type="button" id="show-help" class="helper" aria-label="編集機能とショートカット">?</button></span></div>
+      <div class="pane-foot status editor-foot"><span id="position">Ln 1, Col 1</span><div class="editor-foot-tools"><span class="editor-format">UTF-8 · 2 spaces</span><div class="quote-keys" role="group" aria-label="半角の引用符を入力"><span class="quote-label" aria-hidden="true">半角</span><button type="button" class="helper" data-quote="&quot;" aria-label="半角ダブルクォート">&quot;</button><button type="button" class="helper" data-quote="&#39;" aria-label="半角シングルクォート">&#39;</button><button type="button" class="helper" data-quote="&#96;" aria-label="半角バッククォート">&#96;</button></div><button type="button" id="show-help" class="helper" aria-label="編集機能とショートカット">?</button></div></div>
     </section>
     <section class="pane" id="preview-pane" aria-labelledby="preview-title">
       <div class="pane-head"><div class="pane-title" id="preview-title"><svg class="icon" aria-hidden="true"><use href="#i-monitor"/></svg>ライブプレビュー</div><div class="utility"><button type="button" class="action" id="live-toggle" aria-pressed="true" title="自動更新を切り替え">自動</button><button type="button" class="action" id="refresh" title="プレビューを実行 (Ctrl / ⌘ + Enter)"><svg class="icon" aria-hidden="true"><use href="#i-refresh"/></svg>実行</button></div></div>
       <div class="browser"><span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span><div class="address"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg><span class="url">preview / index.html</span></div><div class="viewport-controls" role="group" aria-label="プレビューの幅"><button type="button" class="action" data-width="auto" aria-pressed="true" title="パネルの幅に合わせる">Fit</button><button type="button" class="action" data-width="375" aria-pressed="false" title="スマートフォン・375px">375</button><button type="button" class="action" data-width="768" aria-pressed="false" title="タブレット・768px">768</button><button type="button" class="action" id="expand-preview" aria-label="プレビューを拡大" aria-pressed="false" title="プレビューを拡大">⤢</button></div></div>
-      <div class="stage"><iframe title="コードのプレビュー" id="preview" sandbox="allow-scripts" referrerpolicy="no-referrer"></iframe></div>
+      <div class="stage"><iframe title="コードのプレビュー" id="preview" sandbox="allow-scripts allow-modals" scrolling="auto" referrerpolicy="no-referrer"></iframe></div>
       <div class="console" id="console-panel"><div class="console-head"><span>JavaScript コンソール</span><button type="button" id="clear-console" class="helper">ログを消去</button></div><ul id="console-log" class="console-log" role="log" aria-label="プレビューのログ"></ul></div>
       <div class="pane-foot status"><button type="button" id="console-toggle" class="helper" aria-expanded="true" aria-controls="console-panel">Console <span id="log-count"></span></button><span class="preview-status" id="preview-indicator"><i class="dot"></i><span id="preview-status" role="status">自動更新オン</span></span><span id="size"></span></div>
     </section>
@@ -60,8 +62,10 @@ body{margin:0;background:var(--page);color:var(--text)}button{font:inherit;color
 <dialog id="editor-help" aria-labelledby="help-heading"><h2 id="help-heading">編集機能とショートカット</h2><dl>
 <dt>入力補完</dt><dd>HTML・CSS・JS の候補を表示します。<kbd>↑</kbd><kbd>↓</kbd> で選択、<kbd>Enter</kbd> / <kbd>Tab</kbd> で確定。<kbd>Ctrl</kbd> / <kbd>⌘</kbd> + <kbd>Space</kbd> で候補を手動表示。</dd>
 <dt>タグ・括弧・インデント</dt><dd><code>&lt;html&gt;</code> のように入力すると閉じタグを追加。開き括弧でペアの内側に入り、閉じ括弧を入力すると既存の閉じ括弧を越えて外側へ移動します。改行時はインデントを引き継ぎます。</dd>
-<dt>検索・プレビュー</dt><dd><kbd>Ctrl</kbd> / <kbd>⌘</kbd> + <kbd>F</kbd> で現在のタブを検索・置換。<kbd>Ctrl</kbd> / <kbd>⌘</kbd> + <kbd>Enter</kbd> で実行。プレビューの幅を変更でき、Console でログやエラーを確認できます。</dd>
+<dt>検索・プレビュー</dt><dd><kbd>Ctrl</kbd> / <kbd>⌘</kbd> + <kbd>F</kbd> で現在のタブを検索・置換。<kbd>Ctrl</kbd> / <kbd>⌘</kbd> + <kbd>Enter</kbd> で実行。プレビューの幅を変更でき、Console でログやエラーを確認できます。プレビュー内の <code>prompt()</code> でブラウザーの入力ダイアログを開けます。</dd>
 <dt>HTML の省略記法</dt><dd><code>!</code>、<code>div.card</code>、<code>ul&gt;li*3</code> などの後に <kbd>Tab</kbd> を押すと展開します。</dd>
+<dt>半角の引用符</dt><dd>エディター下の「半角」ボタンから入力できます。スマートフォンで記号キーボードに切り替える必要はありません。</dd>
+<dt>コメント（メモ）</dt><dd>JavaScript は <code>//</code> または <code>/* … */</code>、CSS は <code>/* … */</code>、HTML は <code>&lt;!-- … --&gt;</code>。引用符内の <code>https://</code> などはコメントになりません。</dd>
 <dt>編集・保存</dt><dd><kbd>Tab</kbd> / <kbd>Shift</kbd> + <kbd>Tab</kbd> で字下げを調整。<kbd>Ctrl</kbd> / <kbd>⌘</kbd> + <kbd>/</kbd> でコメントを切り替え、<kbd>Ctrl</kbd> / <kbd>⌘</kbd> + <kbd>S</kbd> で HTML を書き出します。<kbd>Esc</kbd> で候補を閉じるか、エディターからフォーカスを移します。</dd>
 </dl><form method="dialog"><button class="helper" autofocus>閉じる</button></form></dialog>
 <script>
@@ -259,9 +263,9 @@ function theme(value){
 for(const b of themes) b.addEventListener('click', () => {theme(b.dataset.mode);persist();});
 const escape = str => str.replace(/[&<>]/g, ch => ({'&':'&amp;','\x3c':'&lt;','>':'&gt;'})[ch]);
 const tokens = {
-  html: /\x3c!--[\s\S]*?(?:-->|$)|\x3c\/?[\w:-]+|"[^"]*"|'[^']*'|\/?>/g,
-  css: /\/\*[\s\S]*?(?:\*\/|$)|"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'|#[\da-f]{3,8}\b|\b\d+(?:\.\d+)?(?:px|rem|em|vh|vw|%)?|[.#][\w-]+|@[\w-]+|[{};:(),]/gi,
-  js: /\/\*[\s\S]*?(?:\*\/|$)|\/\/[^\n]*|"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'|`(?:\\.|[^`\\])*`|\b(?:const|let|var|function|return|if|else|true|false|document|new|class|for|while)\b|\b\d+(?:\.\d+)?\b|[{};:(),=]/g
+  html: /\x3c!--[\s\S]*?(?:-->|$)|\x3c\/?[\w:-]+|"[^"]*"|'[^']*'|“[^”]*”|‘[^’]*’|\/?>/g,
+  css: /\/\*[\s\S]*?(?:\*\/|$)|"(?:\\.|[^"\\\n])*(?:"|(?=\n)|$)|'(?:\\.|[^'\\\n])*(?:'|(?=\n)|$)|“[^”\n]*(?:”|(?=\n)|$)|‘[^’\n]*(?:’|(?=\n)|$)|＂[^＂\n]*(?:＂|(?=\n)|$)|＇[^＇\n]*(?:＇|(?=\n)|$)|#[\da-f]{3,8}\b|\b\d+(?:\.\d+)?(?:px|rem|em|vh|vw|%)?|[.#][\w-]+|@[\w-]+|[{};:(),]/gi,
+  js: /\/\*[\s\S]*?(?:\*\/|$)|\/\/[^\n]*|"(?:\\.|[^"\\\n])*(?:"|(?=\n)|$)|'(?:\\.|[^'\\\n])*(?:'|(?=\n)|$)|`(?:\\.|[^`\\])*(?:`|$)|“[^”\n]*(?:”|(?=\n)|$)|‘[^’\n]*(?:’|(?=\n)|$)|＂[^＂\n]*(?:＂|(?=\n)|$)|＇[^＇\n]*(?:＇|(?=\n)|$)|\b(?:const|let|var|function|return|if|else|true|false|document|new|class|for|while)\b|\b\d+(?:\.\d+)?\b|[{};:(),=]/g
 };
 function colorize(text){
   let html = '', end = 0;
@@ -273,7 +277,7 @@ function colorize(text){
   };
   for(const match of text.matchAll(tokens[lang])){
     const s = match[0];
-    const type = /^(\x3c!--|\/\*|\/\/)/.test(s) ? 'comment' : /^["'`]/.test(s) ? 'str' : /^(\d|#[\da-f]{3,8}$)/i.test(s) ? 'num' : /^(\/?>|[{};:(),=])$/.test(s) ? 'punc' : 'tag';
+    const type = /^(\x3c!--|\/\*|\/\/)/.test(s) ? 'comment' : /^["'`“‘＂＇]/.test(s) ? 'str' : /^(\d|#[\da-f]{3,8}$)/i.test(s) ? 'num' : /^(\/?>|[{};:(),=])$/.test(s) ? 'punc' : 'tag';
     html += renderText(end,match.index) + '\x3cspan class="tok-'+type+'">'+renderText(match.index,match.index+s.length)+'\x3c/span>';
     end = match.index+s.length;
   }
@@ -389,8 +393,8 @@ const htmlAttrs=wordList('class id style href src alt title type name value plac
 const booleanAttrs=new Set(wordList('checked disabled required readonly'));
 const voidTags=new Set(wordList('area base br col embed hr img input link meta param source track wbr'));
 const cssProps=wordList('accent-color align-content align-items align-self animation animation-delay animation-duration aspect-ratio backdrop-filter background background-color background-image background-position background-size border border-color border-radius border-width bottom box-shadow box-sizing color column-gap content cursor display filter flex flex-basis flex-direction flex-grow flex-shrink flex-wrap font-family font-size font-style font-weight gap grid grid-area grid-auto-flow grid-template-columns grid-template-rows height inset justify-content justify-items left letter-spacing line-height list-style margin margin-block margin-inline margin-top max-height max-width min-height min-width object-fit opacity outline overflow overflow-x overflow-y padding padding-block padding-inline position right row-gap text-align text-decoration text-overflow text-shadow top transform transform-origin transition transition-duration user-select visibility white-space width z-index');
-const cssValues={display:'block inline inline-block flex inline-flex grid inline-grid none contents',position:'relative absolute fixed sticky static',color:'inherit transparent currentColor white black red',overflow:'auto hidden visible scroll clip',cursor:'pointer default text grab not-allowed',background:'transparent inherit linear-gradient()', 'background-color':'transparent white black inherit','justify-content':'start center end space-between space-around space-evenly','align-items':'start center end stretch baseline','flex-direction':'row column row-reverse column-reverse','flex-wrap':'wrap nowrap wrap-reverse','text-align':'left center right start end justify','box-sizing':'border-box content-box'};
-const jsWords=wordList('const let var function return class async await import export default for while if else switch break continue try catch finally throw new typeof true false null undefined document window console Array Object Math Date JSON Promise Set Map fetch localStorage setTimeout setInterval requestAnimationFrame alert');
+const cssValues={display:'block inline inline-block flex inline-flex grid inline-grid none contents',position:'relative absolute fixed sticky static',color:'inherit transparent currentColor white black red',overflow:'auto hidden visible scroll clip',cursor:'pointer default text grab not-allowed',background:'transparent inherit linear-gradient()', 'background-color':'transparent white black inherit','justify-content':'start center end space-between space-around space-evenly','align-items':'start center end stretch baseline','flex-direction':'row column row-reverse column-reverse','flex-wrap':'wrap nowrap wrap-reverse','text-align':'left center right start end justify','box-sizing':'border-box content-box','font-weight':'normal bold bolder lighter 100 400 500 600 700','font-family':'system-ui sans-serif serif monospace inherit','white-space':'normal nowrap pre pre-wrap pre-line break-spaces','object-fit':'cover contain fill none scale-down','text-decoration':'none underline overline line-through','visibility':'visible hidden collapse'};
+const jsWords=wordList('const let var function return class async await import export default for while if else switch break continue try catch finally throw new typeof true false null undefined document window console Array Object Math Date JSON Promise Set Map fetch localStorage setTimeout setInterval requestAnimationFrame alert prompt confirm');
 const jsMembers={document:'querySelector querySelectorAll getElementById createElement addEventListener body head documentElement',console:'log info warn error table clear',window:'addEventListener innerWidth innerHeight location matchMedia requestAnimationFrame',Math:'round floor ceil random min max abs PI',JSON:'parse stringify',localStorage:'getItem setItem removeItem clear',_:'addEventListener removeEventListener querySelector querySelectorAll classList textContent innerHTML style value dataset length map filter reduce forEach find includes push slice trim replace append remove setAttribute getAttribute'};
 const snippets={log:['console.log()','console.log('.length],qsa:['document.querySelectorAll(\'\')','document.querySelectorAll(\''.length],qs:['document.querySelector(\'\')','document.querySelector(\''.length],fn:['function name() {\n  \n}','function name() {\n  '.length],arrow:['() => {\n  \n}','() => {\n  '.length]};
 let editingProgrammatically=false;
@@ -408,31 +412,50 @@ function currentCandidates(manual){
   const end=source.selectionStart;
   if(end!==source.selectionEnd)return [];
   const before=source.value.slice(0,end), line=before.split('\n').at(-1);
+  const context=editorContext(before);
+  if(context.marker||context.close)return [];
   let entries=[], part='', m;
   const push=(words,detail)=>{entries.push(...words.map(label=>({label,detail,text:label})));};
+  const cssCandidates=(context,inline=false)=>{
+    const open=context.lastIndexOf('{'), close=context.lastIndexOf('}');
+    if(!inline&&open<=close)return false;
+    const fragment=context.slice(Math.max(open,context.lastIndexOf(';'),close)+1);
+    const declaration=fragment.match(/^\s*([\w-]+)\s*:\s*([#\w.-]*)$/);
+    if(declaration){
+      part=declaration[2];const name=declaration[1].toLowerCase();
+      const colorWords='transparent currentColor inherit white black red blue green rebeccapurple rgb() hsl() var()';
+      push(wordList(cssValues[name]||(name.endsWith('color')?colorWords:'inherit initial unset revert var()')),'CSS 値');
+      for(const item of entries)if(item.text.endsWith('()'))item.caret=item.text.length-1;
+    }else{
+      const property=fragment.match(/^\s*([\w-]*)$/);
+      if(!property||(!property[1]&&!manual))return false;
+      part=property[1];push(cssProps,'CSS プロパティ');
+      for(const item of entries)if(!/^\s*:/.test(source.value.slice(end)))item.text+=': ';
+    }
+    return true;
+  };
   if(lang==='html'){
-    if(before.lastIndexOf('\x3c')<=before.lastIndexOf('>'))return [];
+    const raw=scanTags(before).stack.at(-1);
     const tag=before.slice(before.lastIndexOf('\x3c'));
-    if((m=tag.match(/^<(\/?)([\w:-]*)$/))){
+    if(raw?.name==='style'&&!/^\x3c\//.test(tag)){
+      if(!cssCandidates(before.slice(raw.end)))return [];
+    }else if((m=tag.match(/^\x3c[a-z][\w:-]*(?:[^"'<>]|"[^"]*"|'[^']*')*?\sstyle\s*=\s*(?:"([^"]*)|'([^']*))$/i))){
+      if(!cssCandidates(m[1]??m[2],true))return [];
+    }else if(before.lastIndexOf('\x3c')<=before.lastIndexOf('>'))return [];
+    else if((m=tag.match(/^\x3c(\/?)([\w:-]*)$/))){
       part=m[2];
       if(m[1]){const names=openTags(before.slice(0,before.length-tag.length));push([...new Set(names.reverse())],'閉じタグ');entries.forEach(item=>{if(source.value[end]!=='>')item.text+='>';});}
       else push(htmlTags,'HTML タグ');
-    }else if((m=tag.match(/^<[a-z][\w:-]*(?:[^"'<>]|"[^"]*"|'[^']*')*\s([\w:-]*)$/i))){
+    }else if((m=tag.match(/^\x3c[a-z][\w:-]*(?:[^"'<>]|"[^"]*"|'[^']*')*\s([\w:-]*)$/i))){
       part=m[1];push(htmlAttrs,'属性');entries.forEach(item=>{if(!booleanAttrs.has(item.label)&&!/^\s*=/.test(source.value.slice(end))&&!item.label.endsWith('-')){item.text+='=""';item.caret=item.text.length-1;}});
     } else return [];
   } else if(lang==='css'){
-    const fragment=before.slice(Math.max(before.lastIndexOf('{'),before.lastIndexOf(';'),before.lastIndexOf('}'))+1);
-    if((m=fragment.match(/^\s*([\w-]+)\s*:\s*([\w-]*)$/))){part=m[2];push(wordList(cssValues[m[1]]||'inherit initial unset revert var()'),'CSS 値');for(const item of entries)if(item.text.endsWith('()'))item.caret=item.text.length-1;}
-    else {
-      if(before.lastIndexOf('{')<before.lastIndexOf('}')||!before.includes('{'))return [];
-      part=fragment.match(/[\w-]*$/)[0];push(cssProps,'CSS プロパティ');
-      for(const item of entries)if(!/^\s*:/.test(source.value.slice(end)))item.text+=': ';
-    }
+    if(!cssCandidates(before))return [];
   }else{
-    if(/(^|\s)\/\/[^\n]*$/.test(line))return [];
     part=line.match(/[\w$]*$/)[0];
     const object=line.slice(0,line.length-part.length).match(/([\w$]+)\.$/);
-    if(object)push(wordList(jsMembers[object[1]]||jsMembers._),'JS メンバー');
+    if(object?.[1]==='style'){push(cssProps.map(name=>name.replace(/-([a-z])/g,(_,ch)=>ch.toUpperCase())),'スタイル');push(['setProperty','getPropertyValue','removeProperty'],'スタイル');}
+    else if(object)push(wordList(jsMembers[object[1]]||jsMembers._),'JS メンバー');
     else {
       for(const [label,[text,caret]] of Object.entries(snippets)) entries.push({label,detail:'スニペット',text,caret});
       const declared=[...before.matchAll(/\b(?:let|const|var|function|class)\s+([\w$]+)/g)].map(match=>match[1]);
@@ -477,11 +500,12 @@ function acceptSuggestion(i){
 }
 const rawTags=new Set(wordList('script style textarea title iframe xmp noembed noframes plaintext'));
 function scanTags(text){
-  const stack=[];let last=null;
+  const stack=[];let last=null,partial=null,comment=false;
   const lex=/\x3c!--[\s\S]*?(?:-->|$)|\x3c!\[CDATA\[[\s\S]*?(?:\]\]>|$)|\x3c![^>]*(?:>|$)|<\?[^>]*(?:>|$)|<(\/?)([a-z][^\s/<>"'=]*)(?=[\s/>]|$)(?:[^"'<>]|"[^"]*(?:"|$)|'[^']*(?:'|$))*(>|$)/gi;
   for(let match;(match=lex.exec(text));){
-    const name=match[2]?.toLowerCase();if(!name){last=null;continue;}
-    if(!match[3])break;
+    const name=match[2]?.toLowerCase();
+    if(!name){last=null;if(match[0].startsWith('\x3c!--')&&!match[0].slice(4).includes('-->'))comment=true;continue;}
+    if(!match[3]){partial=match.index;break;}
     const closing=Boolean(match[1]),selfClosing=match[0].endsWith('/>');
     last={name,spelling:match[2], closing,selfClosing,end:lex.lastIndex,start:match.index};
     if(closing){const index=stack.findLastIndex(tag=>tag.name===name);if(index>=0)stack.length=index;}
@@ -494,7 +518,7 @@ function scanTags(text){
       }
     }
   }
-  return {stack,last};
+  return {stack,last,partial,comment};
 }
 function openTags(text){return scanTags(text).stack.map(tag=>tag.spelling);}
 function expandHtml(before,pos){
@@ -547,10 +571,63 @@ function commentCode(start,end){
 source.addEventListener('input',e=>{update();if(!e.isComposing && e.inputType!=='historyUndo' && e.inputType!=='historyRedo')showSuggestions();else hideSuggestions();});
 const editorPairs={'(':')','[':']','{':'}','"':'"',"'":"'",'`':'`','“':'”','‘':'’','«':'»','‹':'›','（':'）','［':'］','｛':'｝','【':'】','〔':'〕','〈':'〉','《':'》','「':'」','『':'』','〖':'〗','〘':'〙','〚':'〛','＂':'＂','＇':'＇','＜':'＞'};
 const closingPairs=new Set(Object.values(editorPairs));
+const quotePairs={'"':'"',"'":"'",'`':'`','“':'”','‘':'’','＂':'＂','＇':'＇'};
+function codeContext(text, syntax){
+  let close='', marker='', escaped=false;
+  for(let i=0;i<text.length;i++){
+    const ch=text[i], next=text[i+1];
+    if(marker==='//'){if(ch==='\n')marker='';continue;}
+    if(marker==='/*'){if(ch==='*'&&next==='/'){marker='';i++;}continue;}
+    if(close){
+      if(escaped){escaped=false;continue;}
+      if(ch==='\\'){escaped=true;continue;}
+      if(ch===close){close='';continue;}
+      if(ch==='\n'&&close!=='`'&&syntax==='js')close='';
+      continue;
+    }
+    if(ch==='/'&&next==='*'){marker='/*';i++;continue;}
+    if(syntax==='js'&&ch==='/'&&next==='/'){marker='//';i++;continue;}
+    if(quotePairs[ch]&&!(ch==="'"&&/[\p{L}\p{N}]/u.test(text[i-1]||'')))close=quotePairs[ch];
+  }
+  return {syntax,marker,close,escaped};
+}
+function editorContext(text){
+  if(lang!=='html')return codeContext(text,lang);
+  const scanned=scanTags(text);
+  const raw=scanned.stack.at(-1);
+  if(scanned.comment)return {syntax:'html',marker:'\x3c!--'};
+  if(raw?.name==='script'||raw?.name==='style')return codeContext(text.slice(raw.end),raw.name==='script'?'js':'css');
+  if(rawTags.has(raw?.name))return {syntax:'plain'};
+  const start=scanned.partial;
+  if(start!=null){
+    const part=text.slice(start);
+    const attr=part.match(/\s([\w:-]+)\s*=\s*(?:"([^"]*)|'([^']*))$/);
+    if(attr){
+      if(attr[1].toLowerCase()==='style')return {...codeContext(attr[2]??attr[3],'css'),attribute:true,outerQuote:attr[2]===undefined?"'":'"'};
+      return {syntax:'html',close:attr[2]===undefined?"'":'"'};
+    }
+  }
+  return {syntax:'html'};
+}
 function smartCharacter(e,key){
   const start=source.selectionStart,end=source.selectionEnd;
   const before=source.value.slice(0,start),after=source.value.slice(end);
   const handle=(...args)=>{e.preventDefault();if(args.length)replaceCode(start,end,...args);else{source.setSelectionRange(start+1,start+1);position();}hideSuggestions();return true;};
+  if(start===end){
+    const context=editorContext(before);
+    if(context.close){
+      if(!context.escaped&&key===context.close&&after.startsWith(key))return handle();
+      return false;
+    }
+    if(context.marker){
+      if(context.marker==='/*'&&((key==='*'&&after.startsWith('*/'))||(key==='/'&&before.endsWith('*')&&after.startsWith('/'))))return handle();
+      if(context.marker==='\x3c!--'&&((key==='-'&&/^-{1,2}>/.test(after))||(key==='>'&&before.endsWith('--')&&after.startsWith('>'))))return handle();
+      return false;
+    }
+    if(context.outerQuote&&key===context.outerQuote&&after.startsWith(key))return handle();
+    if((context.syntax==='css'||context.syntax==='js')&&key==='*'&&before.endsWith('/')&&!after.startsWith('*/'))return handle('**/',1);
+    if(context.syntax==='html'&&key==='-'&&before.endsWith('\x3c!-')&&!after.startsWith('-->'))return handle('---' + '>',1);
+  }
   if(lang==='html'&&start===end){
     if(key==='>'){
       const {stack,last}=scanTags(before+'>');
@@ -578,6 +655,14 @@ function smartCharacter(e,key){
   const inside=source.value.slice(start,end);
   return handle(key+inside+close,key.length,key.length+inside.length);
 }
+for(const button of document.querySelectorAll('[data-quote]')){
+  button.addEventListener('pointerdown',e=>{if(document.activeElement===source)e.preventDefault();});
+  button.addEventListener('click',()=>{
+    const start=source.selectionStart,end=source.selectionEnd,key=button.dataset.quote;
+    source.focus({preventScroll:true});source.setSelectionRange(start,end);
+    if(!smartCharacter({preventDefault(){}},key)){replaceCode(start,end,key);hideSuggestions();}
+  });
+}
 function isWholePair(text){return text?.length===2&&editorPairs[text[0]]===text[1];}
 function skipWholePair(e,text){
   if(!isWholePair(text)||!e.cancelable)return;
@@ -598,12 +683,13 @@ source.addEventListener('compositionend',e=>{
   queueMicrotask(()=>{
     if(saved&&data&&source.value===saved.value.slice(0,saved.start)+data+saved.value.slice(saved.end)){
       const {start,end,value}=saved;
+      const context=editorContext(value.slice(0,start));
       const before=value[start-1],after=value[end];
-      const singleClose=start===end&&closingPairs.has(data)&&after===data;
+      const singleClose=start===end&&!context.escaped&&(!context.close||context.close===data)&&!context.marker&&closingPairs.has(data)&&after===data;
       const wholePair=start===end&&isWholePair(data)&&before===data[0]&&after===data[1];
       if(singleClose||wholePair){
         replaceCode(start,start+data.length,'');source.setSelectionRange(start+1,start+1);
-      } else if(editorPairs[data]&&(data!=="'"||!before||!/[\p{L}\p{N}]/u.test(before))){
+      } else if(!context.close&&!context.marker&&editorPairs[data]&&(data!=="'"||!before||!/[\p{L}\p{N}]/u.test(before))){
         const inside=value.slice(start,end);replaceCode(start,start+data.length,data+inside+editorPairs[data],data.length,data.length+inside.length);
       }
     }
@@ -613,6 +699,34 @@ source.addEventListener('compositionend',e=>{
 source.addEventListener('scroll',()=>{syncScroll();placeSuggestions();},{passive:true});
 source.addEventListener('click',hideSuggestions);source.addEventListener('blur',hideSuggestions);
 for(const event of ['keyup','click','select','focus'])source.addEventListener(event,position);
+const blockPairs=new Map(Object.entries(editorPairs).filter(([opening,closing])=>opening!==closing&&!['“','‘','«','‹'].includes(opening)));
+function lineBreakContext(){
+  const before=source.value.slice(0,source.selectionStart), after=source.value.slice(source.selectionEnd);
+  const indent=before.split('\n').at(-1).match(/^[ \t]*/)[0];
+  const prefix=before.trimEnd(), opening=prefix.at(-1);
+  const context=editorContext(before);
+  if(context.marker&&context.marker!=='//'&&prefix.endsWith(context.marker))return {indent,closing:context.marker==='/*'?'*/':'-->',after,tag:false};
+  if(context.marker||context.close)return {indent,closing:null,after,tag:false};
+  if(blockPairs.has(opening))return {indent, closing:blockPairs.get(opening), after, tag:false};
+  if(lang==='html'&&opening==='>'){
+    const {stack,last}=scanTags(prefix);
+    if(last?.end===prefix.length && last===stack.at(-1))return {indent, closing:'\x3c/'+last.name, after, tag:true};
+  }
+  return {indent, closing:null, after, tag:false};
+}
+function insertNewline(){
+  const {indent,closing,after,tag}=lineBreakContext();
+  const leading=after.match(/^[ \t]*/)[0].length, suffix=after.slice(leading);
+  const close=closing&&(tag ? (suffix.toLowerCase().startsWith(closing)&&/^[\s>]/.test(suffix.slice(closing.length))) : suffix.startsWith(closing));
+  const inner='\n'+indent+(closing?'  ':'');
+  replaceCode(source.selectionStart,source.selectionEnd+(close?leading:0),inner+(close?'\n'+indent:''),inner.length);
+  hideSuggestions();
+}
+source.addEventListener('beforeinput',e=>{
+  if(!editingProgrammatically&&!e.isComposing&&e.cancelable&&e.inputType==='insertLineBreak'){
+    e.preventDefault();if(suggestions.length&&!lineBreakContext().closing)acceptSuggestion(selected);else insertNewline();
+  }
+});
 source.addEventListener('keydown',e=>{
   if(e.isComposing||e.keyCode===229)return;
   const key=e.key, start=source.selectionStart, end=source.selectionEnd, before=source.value.slice(0,start), after=source.value.slice(end), combined=e.ctrlKey||e.metaKey;
@@ -623,17 +737,11 @@ source.addEventListener('keydown',e=>{
   if(key==='Escape'){e.preventDefault();if(suggestions.length)hideSuggestions();else document.querySelector('[role=tab][aria-selected=true]').focus();return;}
   if(suggestions.length){
     if(key==='ArrowDown'||key==='ArrowUp'){e.preventDefault();selected=(selected+(key==='ArrowDown'?1:-1)+suggestions.length)%suggestions.length;markSuggestion();return;}
-    if(key==='Enter'||(key==='Tab'&&!e.shiftKey)){e.preventDefault();acceptSuggestion(selected);return;}
+    if((key==='Enter'&&!lineBreakContext().closing)||(key==='Tab'&&!e.shiftKey)){e.preventDefault();acceptSuggestion(selected);return;}
     if(['ArrowLeft','ArrowRight','Home','End','PageUp','PageDown'].includes(key))hideSuggestions();
   }
   if(key==='Tab'){handle();editIndent(e.shiftKey,start,end);hideSuggestions();return;}
-  if(key==='Enter'){
-    handle();const indent=before.split('\n').at(-1).match(/^[ \t]*/)[0];
-    const open=lang==='html'?/<([a-z][\w:-]*)(?:[^<>]*)>\s*$/i.exec(before):/([{[(])\s*$/.exec(before);
-    const block=open&&(lang!=='html'||(!voidTags.has(open[1].toLowerCase())&&!open[0].trimEnd().endsWith('/>')));
-    const close=block&&(lang==='html'?after.trimStart().toLowerCase().startsWith('\x3c/'+open[1].toLowerCase()+'>'):after.trimStart().startsWith(({ '{':'}','[':']','(':')' })[open[1]]));
-    const head='\n'+indent+(block?'  ':'');replaceCode(start,end,head+(close?'\n'+indent:''),head.length);hideSuggestions();return;
-  }
+  if(key==='Enter'){handle();insertNewline();return;}
   if(key==='Backspace'&&start===end&&editorPairs[before.at(-1)]&&editorPairs[before.at(-1)]===after[0]){handle();replaceCode(start-1,end+1,'');hideSuggestions();return;}
   if(key.length===1) smartCharacter(e,key);
 });
@@ -697,6 +805,6 @@ el('show-help').addEventListener('click',()=>el('editor-help').showModal());
 new ResizeObserver(()=>{el('size').textContent=`${frame.clientWidth} × ${frame.clientHeight}`;}).observe(frame);
 theme(mode);switchTab(lang);render();
 </script>
-<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a66a662568b47966',t:'MTc5NjcxODUzMQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a66a662568b47966',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6895803dc4c2363',t:'MTc5NzA0MzAxMQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6895803dc4c2363',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
+</body>
 </html>
